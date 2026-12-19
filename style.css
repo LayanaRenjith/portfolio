@@ -4,16 +4,16 @@
     height: 200px;
     border-radius: 50%;
     object-fit: cover;
-    border: 3px solid #D99A91;
+    border: 3px solid #9575CD;
 }
 
 body {
-    background-color: #D99A91;
+    background-color: #B39DDB;
     font-family: Arial, sans-serif;
 }
 
 .container {
-    background-color: white;
+    background-color: #FFFFFF;
     width: 70%;
     margin: 50px auto;
     padding: 30px;
@@ -25,4 +25,18 @@ body {
 ul {
     display: inline-block;
     text-align: left;
+}
+
+h1 {
+    color: #673AB7;
+}
+
+h2 {
+    color: #7E57C2;
+}
+
+textarea {
+    padding: 10px;
+    border: 2px solid #B39DDB;
+    border-radius: 8px;
 }
